@@ -10,6 +10,19 @@
 
 **Eth2 (OPT): 10.0.6.2/24**
 
+### Interface Commands
+
+`set interfaces ethernet eth0 address 10.0.17.15/24`
+
+`set interfaces ethernet eth0 description WAN`
+
+`set interfaces ethernet eth1 address 10.0.5.2/24`
+
+`set interfaces ethernet eth1 description LAN`
+
+`set interfaces ethernet eth2 address 10.0.6.2/24`
+
+`set interfaces ethernet eth2 description OPT`
 
 ## Vyos 2
 
