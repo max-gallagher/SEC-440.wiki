@@ -185,3 +185,6 @@ set system host-name 'max-vyos2'
 
 set system name-server 10.0.17.2
 
+
+
+# 2FA Set-Up
