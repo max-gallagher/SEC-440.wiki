@@ -1,6 +1,6 @@
 [[Week 1]]
 
-# ** Vyos 1 Config**
+# **Vyos 1 Config**
 
 ### High Availability VRRP
 
