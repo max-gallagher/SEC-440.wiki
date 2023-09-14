@@ -1,6 +1,6 @@
 [[Week 1]]
 
-## Vyos 1 Config
+# Vyos 1 Config
 
 ### High Availability VRRP
 
@@ -93,7 +93,7 @@ set system host-name 'max-vyos1'
 set system name-server 10.0.17.2
 
 
-## Vyos 2 Config
+# Vyos 2 Config
 
 ### High Availability VRRP
 
