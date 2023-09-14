@@ -42,6 +42,57 @@ set interfaces ethernet eth2 address 10.0.6.2/24
 
 set interfaces ethernet eth2 description OPT
 
+## NAT Rules
+
+set nat source rule 10 description 'NAT-LAN-to-WAN'
+
+set nat source rule 10 outbound-interface eth0
+
+set nat source rule 10 source address 10.0.5.0/24
+
+set nat source rule 10 translation address masquerade
+
+set nat destination rule 20 description HTTP-to-WEB01
+
+set nat destination rule 20 destination port 80
+
+set nat destination rule 20 inbound-interface eth0
+
+set nat destination rule 20 protocol TCP
+
+set nat destination rule 20 translation address 10.0.5.100
+
+set nat destination rule 20 translation port 80
+
+set nat destination rule 30 description SSH-to-WEB01
+
+set nat destination rule 30 destination port 22
+
+set nat destination rule 30 inbound-interface eth0
+
+set nat destination rule 30 protocol tcp
+
+set nat destination rule 30 translation address 10.0.5.100
+
+set nat destination rule 30 translation port 22
+
+## DNS and SSH
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+
+set service dns forwarding allow-from 10.0.5.0/24
+
+set service dns forwarding listen-address 10.0.5.1
+
+set service dns forwarding system
+
+set service ssh listen-address 0.0.0.0
+
+set system host-name 'max-vyos1'
+
+set system name-server 10.0.17.2
+
+
 ## Vyos 2 Config
 
 ### High Availability VRRP
@@ -83,4 +134,54 @@ set interfaces ethernet eth1 description LAN
 set interfaces ethernet eth2 address 10.0.6.3/24
 
 set interfaces ethernet eth2 description OPT
+
+## NAT Rules
+
+et nat source rule 10 description 'NAT-LAN-to-WAN'
+
+set nat source rule 10 outbound-interface eth0
+
+set nat source rule 10 source address 10.0.5.0/24
+
+set nat source rule 10 translation address masquerade
+
+set nat destination rule 20 description HTTP-to-WEB01
+
+set nat destination rule 20 destination port 80
+
+set nat destination rule 20 inbound-interface eth0
+
+set nat destination rule 20 protocol TCP
+
+set nat destination rule 20 translation address 10.0.5.100
+
+set nat destination rule 20 translation port 80
+
+set nat destination rule 30 description SSH-to-WEB01
+
+set nat destination rule 30 destination port 22
+
+set nat destination rule 30 inbound-interface eth0
+
+set nat destination rule 30 protocol tcp
+
+set nat destination rule 30 translation address 10.0.5.100
+
+set nat destination rule 30 translation port 22
+
+## DNS and SSH
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+
+set service dns forwarding allow-from 10.0.5.0/24
+
+set service dns forwarding listen-address 10.0.5.1
+
+set service dns forwarding system
+
+set service ssh listen-address 0.0.0.0
+
+set system host-name 'max-vyos2'
+
+set system name-server 10.0.17.2
 
