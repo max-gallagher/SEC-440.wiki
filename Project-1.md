@@ -1,4 +1,3 @@
-[[Week 1]]
 
 # **Vyos 1 Config**
 
@@ -188,3 +187,25 @@ set system name-server 10.0.17.2
 
 
 # 2FA Set-Up
+
+Link with instructions:  https://www.digitalocean.com/community/tutorials/how-to-set-up-multi-factor-authentication-for-ssh-on-centos-8
+
+### Commands/Guide:
+
+sudo yum search epel
+
+sudo yum install epel-release
+
+sudo yum install google-authenticator qrencode-libs
+
+yum install google-authenticator
+
+google-authenticator  **After this you will be asked some configuration questions you can say yes to all of these, only one to really b e careful with is the one asking if you want the last 3 tokens to stay usable as this weakens security**
+
+sudo cp /etc/pam.d/sshd /etc/pam.d/sshd.bak
+
+sudo nano /etc/pam.d/sshd
+
+**Add this to the bottom of the file** "auth       required     pam_google_authenticator.so"
+
+
