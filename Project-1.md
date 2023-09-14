@@ -219,3 +219,13 @@ sudo nano /etc/ssh/sshd_config
 **Change the "ChallengeResponseAuthentication from no to yes**
 
 **2FA should be set up properly now, to test try to ssh into the box from one of the xubuntu boxes**
+
+
+# Reflection
+
+This was a very interesting lab for me as it really forced me to get back into things which made me feel like this was perfect for a first assignment. The main struggle I had was that for some reason my vyos2 box would occasionally delete configurations at what seems like random so there were multiple times that stuff would just randomly stop working and I would have no clue why
+
+
+# Video
+
+https://drive.google.com/file/d/1RTSrLA_u1O8nUQWTjwdgq_9F44Xhi-Xy/view?usp=sharing
