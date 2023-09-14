@@ -200,7 +200,11 @@ sudo yum install google-authenticator qrencode-libs
 
 yum install google-authenticator
 
-google-authenticator  **After this you will be asked some configuration questions you can say yes to all of these, only one to really b e careful with is the one asking if you want the last 3 tokens to stay usable as this weakens security**
+google-authenticator
+
+**Take out your phone and open the google authenticator app, from here add a authenticator by entering the code shown below the QR code**
+
+**After this you will be asked some configuration questions you can say yes to all of these, only one to really b e careful with is the one asking if you want the last 3 tokens to stay usable as this weakens security**
 
 sudo cp /etc/pam.d/sshd /etc/pam.d/sshd.bak
 
@@ -208,4 +212,10 @@ sudo nano /etc/pam.d/sshd
 
 **Add this to the bottom of the file** "auth       required     pam_google_authenticator.so"
 
+sudo cp /etc/ssh/sshd_config /etc/ssh/sshd_config.bak
 
+sudo nano /etc/ssh/sshd_config
+
+**Change the "ChallengeResponseAuthentication from no to yes**
+
+**2FA should be set up properly now, to test try to ssh into the box from one of the xubuntu boxes**
