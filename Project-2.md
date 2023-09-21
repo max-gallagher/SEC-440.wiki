@@ -72,17 +72,13 @@ set service dns forwarding listen-address 10.0.6.1
 
 Install HAProxy: `apt install haproxy`
 
-Enable HAProxy: 
-
-![Screenshot 2023-09-20 224842](https://github.com/max-gallagher/SEC-440/assets/70865313/fe018a73-cc41-4688-8a0f-6a51479f63a3)
-
 HAProxy Config: (/etc/haproxy/haproxy.cfg)
 
-Frontend Config:
+Frontend Config: (Just add to the end of the config file)
 
 ![Screenshot 2023-09-20 225256](https://github.com/max-gallagher/SEC-440/assets/70865313/857e4581-859a-4c52-b093-2db458eed741)
 
-Backend Config:
+Backend Config: (Just add to the end of the config file)
 
 ![Screenshot 2023-09-20 230233](https://github.com/max-gallagher/SEC-440/assets/70865313/136a0a22-ebeb-4bf8-ad12-c240e66c4286)
 
