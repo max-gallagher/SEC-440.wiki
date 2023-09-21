@@ -38,7 +38,7 @@ HA02:
 ![Screenshot 2023-09-20 223814](https://github.com/max-gallagher/SEC-440/assets/70865313/96b42687-c79a-49be-8094-372132c627a5)
 
 
-## OPT Configs in Vyos
+## OPT Configs in Vyos (these configs are temporary so that we are able to access the internet during the project setup)
 
 ### Vyos1:
 
@@ -82,5 +82,6 @@ Backend Config: (Just add to the end of the config file)
 
 ![Screenshot 2023-09-20 230233](https://github.com/max-gallagher/SEC-440/assets/70865313/136a0a22-ebeb-4bf8-ad12-c240e66c4286)
 
-## Keepalived
+## Keepalived (do on both HA01 and HA02)
 
+Install Keepalived: apt-get install keepalived
