@@ -10,7 +10,7 @@
 
 - Set up OPT configs in Vyos
 
-- Figure out and set up HAproxy and keepaliveD
+- Figure out and set up HAproxy and keepalived
 
 
 ## HA01 and HA02
@@ -81,4 +81,6 @@ Frontend Config: (Just add to the end of the config file)
 Backend Config: (Just add to the end of the config file)
 
 ![Screenshot 2023-09-20 230233](https://github.com/max-gallagher/SEC-440/assets/70865313/136a0a22-ebeb-4bf8-ad12-c240e66c4286)
+
+## Keepalived
 
