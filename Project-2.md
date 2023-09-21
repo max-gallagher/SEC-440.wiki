@@ -1,8 +1,8 @@
-# Web and Proxy Redundancy 
+#Web and Proxy Redundancy 
 
 
 
-## Deliverable 1: Project Plan
+##Deliverable 1: Project Plan
 
 - Set up OPT configs in Vyos
 
