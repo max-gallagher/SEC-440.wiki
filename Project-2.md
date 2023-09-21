@@ -67,3 +67,22 @@ set nat source rule 20 translation address masquerade
 set service dns forwarding allow-from 10.0.6.0/24
 
 set service dns forwarding listen-address 10.0.6.1
+
+## HAProxy: (as name entails this is on HA01 and HA02)
+
+Install HAProxy: `apt install haproxy`
+
+Enable HAProxy: 
+
+![Screenshot 2023-09-20 224842](https://github.com/max-gallagher/SEC-440/assets/70865313/fe018a73-cc41-4688-8a0f-6a51479f63a3)
+
+HAProxy Config: (/etc/haproxy/haproxy.cfg)
+
+Frontend Config:
+
+![Screenshot 2023-09-20 225256](https://github.com/max-gallagher/SEC-440/assets/70865313/857e4581-859a-4c52-b093-2db458eed741)
+
+Backend Config:
+
+![Screenshot 2023-09-20 230233](https://github.com/max-gallagher/SEC-440/assets/70865313/136a0a22-ebeb-4bf8-ad12-c240e66c4286)
+
