@@ -38,7 +38,7 @@ HA02:
 ![Screenshot 2023-09-20 223814](https://github.com/max-gallagher/SEC-440/assets/70865313/96b42687-c79a-49be-8094-372132c627a5)
 
 
-## OPT Configs in Vyos (these configs are temporary so that we are able to access the internet during the project setup)
+## OPT Configs in Vyos 
 
 ### Vyos1:
 
@@ -97,3 +97,18 @@ HA02:
 ![Screenshot 2023-09-20 231701](https://github.com/max-gallagher/SEC-440/assets/70865313/78dcad5e-7cf5-415f-830c-3c4e86874f4d)
 
 
+## Final Vyos Configs
+
+set nat destination rule 40 destination address 10.0.17.105
+
+set nat destination rule 40 destination port 80
+
+set nat destination rule 40 inbound-interface eth0
+
+set nat destination rule 40 protocol tcp
+
+set nat destination rule 40 translation address 10.0.6.10
+
+set nat destination rule 40 translation port 80
+
+set nat destination rule 40 description HTTP-to-HA
