@@ -84,4 +84,16 @@ Backend Config: (Just add to the end of the config file)
 
 ## Keepalived (do on both HA01 and HA02)
 
-Install Keepalived: apt-get install keepalived
+Install Keepalived: apt-get install keepalive
+
+Keepalived config: /etc/keepalived/keepalived.conf
+
+HA01: 
+
+![Screenshot 2023-09-20 231458](https://github.com/max-gallagher/SEC-440/assets/70865313/29054e02-ce60-438d-980b-959f917585ee)
+
+HA02:
+
+![Screenshot 2023-09-20 231701](https://github.com/max-gallagher/SEC-440/assets/70865313/78dcad5e-7cf5-415f-830c-3c4e86874f4d)
+
+
