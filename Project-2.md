@@ -10,7 +10,7 @@
 
 - Set up OPT configs in Vyos
 
-- Figure out and set up HAproxy
+- Figure out and set up HAproxy and keepaliveD
 
 
 ## HA01 and HA02
@@ -31,6 +31,11 @@ HA02:
 ![Screenshot 2023-09-20 221851](https://github.com/max-gallagher/SEC-440/assets/70865313/34b6fa7c-3cd6-469b-a4ed-49da8ff1bca9)
 
 ![Screenshot 2023-09-20 221859](https://github.com/max-gallagher/SEC-440/assets/70865313/ca1e9f8f-bde9-425d-9ea0-405062df66ea)
+
+## Web02 Config
+
+
+![Screenshot 2023-09-20 223814](https://github.com/max-gallagher/SEC-440/assets/70865313/96b42687-c79a-49be-8094-372132c627a5)
 
 
 ## OPT Configs in Vyos
