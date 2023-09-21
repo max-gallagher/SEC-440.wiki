@@ -6,9 +6,9 @@
 
 - Set up configs networking on HA01 and HA02
 
-- Set up OPT configs in Vyos
-
 - Set up configs and networking on Web02
+
+- Set up OPT configs in Vyos
 
 - Figure out and set up HAproxy
 
