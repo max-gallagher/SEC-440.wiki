@@ -15,4 +15,16 @@
 
 ## HA01 and HA02
 
+
 ### Netplan
+
+
+HA01: 
+
+![Screenshot 2023-09-20 221443](https://github.com/max-gallagher/SEC-440/assets/70865313/4b8d52ed-4292-4450-b5d9-ec432dc59b74)
+
+![Screenshot 2023-09-20 221349](https://github.com/max-gallagher/SEC-440/assets/70865313/6d8b1432-ea14-4799-9186-e069810b62ea)
+
+
+HA02:
+
