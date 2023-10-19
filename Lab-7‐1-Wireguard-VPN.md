@@ -105,7 +105,28 @@ sudo apt-get install wireguard
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/16c2676d-693d-42f8-b505-ddd4aa3ea69d)
 
+## Connectivity Test #2: Connecting to Apache 
+
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/5deba0a5-c94d-4560-bbf5-e72081d4e5ec)
 
+## IP table/accessing 10.0.6.0/24 
+
+AWS wg0.conf
+
+- Add 10.0.6.0/24 to list of allowed ips
+
+- Add PostUp and PostDown configs
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/8e7747c4-8b22-4214-8b73-6958e64b373b)
+
+XubuntuLAN wg0.conf
+
+- Add PostUp and PostDown configs
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/5dfc455a-5806-4c05-b264-c5a59da0f47a)
+
+## Connectivity Test #3: Connection to 10.0.6.10
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/24ab3426-07fb-4744-9ce2-d1d51e2660ec)
 
 
