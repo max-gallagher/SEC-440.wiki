@@ -2,7 +2,8 @@
 
 
 ## Labs
-
+  
+[[AWS-WireGuard]]
 
 ## Projects
 
