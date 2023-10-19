@@ -1,4 +1,3 @@
-# Lab 7-1 Wireguard VPN
 
 
 ## Instance Config:
