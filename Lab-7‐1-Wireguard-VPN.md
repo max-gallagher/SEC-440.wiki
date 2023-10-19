@@ -30,3 +30,19 @@ Before being able to ssh in you will be told that there is not enough security o
 SSH into the box
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/23b2a9d8-0ced-442f-9d52-59e20e074661)
+
+
+## Wireguard Setup
+
+### Install Wireguard
+
+sudo apt-get update 
+
+sudo apt-get install wireguard 
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/a71579e3-63e4-497d-a571-f3b878058cb6)
+
+### Setup Keypair
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/c8a417ab-0f44-4c15-b0c1-259e5b5aa4ef)
+
