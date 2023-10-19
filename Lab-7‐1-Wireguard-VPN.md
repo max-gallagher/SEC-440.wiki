@@ -55,6 +55,12 @@ sudo apt-get install wireguard
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/0e8e8988-c946-4cce-a2fd-7589169adbe4)
 
+## Save config
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/a6f8b4da-a85f-4379-a654-3cd9a618714a)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/3e266abe-e5d4-4c7a-ba2c-7b6d67fbe386)
+
 ## Wireguard Setup xubuntu-LAN
 
 ### Install Wireguard
@@ -74,3 +80,14 @@ sudo apt-get install wireguard
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/641204c4-1d7b-43e7-a69f-7facf5ca8996)
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/e38c739a-4531-4a97-91b4-e542517f157d)
+
+## Save config
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/11618cb7-47ba-4fa5-b098-9693c0c15654)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/205155f4-8484-49df-925e-ad21f37239f5)
+
+## Update Security Group
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/0ea1babc-dfa3-4858-888f-14f7f3401e35)
+
