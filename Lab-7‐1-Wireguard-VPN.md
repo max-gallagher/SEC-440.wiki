@@ -53,6 +53,8 @@ sudo apt-get install wireguard
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/159c7eb1-ceff-4ce0-afed-d1f0a13f20e1)
 
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/0e8e8988-c946-4cce-a2fd-7589169adbe4)
+
 ## Wireguard Setup xubuntu-LAN
 
 ### Install Wireguard
