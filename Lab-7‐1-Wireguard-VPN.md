@@ -91,3 +91,21 @@ sudo apt-get install wireguard
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/0ea1babc-dfa3-4858-888f-14f7f3401e35)
 
+## Starting Wireguard
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/1cdfca5c-2d3c-48c6-92b0-670d8d389f6e)
+
+### Connectivity Test 1: SSH
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/4f5ec0b8-84f9-403e-930e-074a9cee1b14)
+
+### Apache
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/cc030f53-09f6-45ab-bc91-5a35f451e96b)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/16c2676d-693d-42f8-b505-ddd4aa3ea69d)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/5deba0a5-c94d-4560-bbf5-e72081d4e5ec)
+
+
+
