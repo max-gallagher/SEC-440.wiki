@@ -1,18 +1,32 @@
-### Lab 7-1 Wireguard VPN
+# Lab 7-1 Wireguard VPN
 
 
-Security Group:
+## Instance Config:
 
-VPC:
+Security Group: launch-wizard-2
 
-Subnet
+VPC: vpc-0cd2b8697427b7edb
 
-IpV4:
+Subnet subnet-09989e9a211256f90
 
-### Instance Config:
+IpV4: ec2-54-85-72-64.compute-1.amazonaws.com
+
+Keypair: AWS-WireGuard
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/dfb8b5dc-93ee-4bc5-887e-d8d587861f0a)
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/82c2cd8b-f8bc-4a48-91a6-7afd6071005d)
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/af1ae919-66aa-440e-8783-1f7dfb9fad5c)
+
+## SSH into Instance for xubuntu-LAN
+
+Download Keyfile from Google Drive or FTP it to the box (I used google drive)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/b9c1753c-00c3-411b-b044-b5611faf778b)
+
+Before being able to ssh in you will be told that there is not enough security on the key so run the command `chmod 400 "name of key".pem`
+
+SSH into the box
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/23b2a9d8-0ced-442f-9d52-59e20e074661)
