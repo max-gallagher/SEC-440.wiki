@@ -32,7 +32,7 @@ SSH into the box
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/23b2a9d8-0ced-442f-9d52-59e20e074661)
 
 
-## Wireguard Setup
+## Wireguard Setup AWS
 
 ### Install Wireguard
 
@@ -46,3 +46,30 @@ sudo apt-get install wireguard
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/c8a417ab-0f44-4c15-b0c1-259e5b5aa4ef)
 
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/b9148505-951f-4ed8-8af3-b90958b15931)
+
+### Config Interface
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/1675a404-4fd8-442f-9fa0-a03c25480565)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/159c7eb1-ceff-4ce0-afed-d1f0a13f20e1)
+
+## Wireguard Setup xubuntu-LAN
+
+### Install Wireguard
+
+sudo apt-get update 
+
+sudo apt-get install wireguard 
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/32d510d7-6ab3-4319-8367-5dcf20427b9f)
+
+### Setup Keypair
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/7c4100b0-cff0-4746-b261-eb944dd12bd9)
+
+### Config Interface
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/641204c4-1d7b-43e7-a69f-7facf5ca8996)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/e38c739a-4531-4a97-91b4-e542517f157d)
