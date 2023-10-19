@@ -1,9 +1,15 @@
+### Lab 7-1 Wireguard VPN
+
+
 Security Group:
+
 VPC:
+
 Subnet
+
 IpV4:
 
-Instance Config:
+### Instance Config:
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/dfb8b5dc-93ee-4bc5-887e-d8d587861f0a)
 
