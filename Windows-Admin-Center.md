@@ -21,6 +21,11 @@ https://server-essentials.com/support/windows-admin-center-connection-error-winr
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/ed4e5b35-4c2c-40fe-b85f-2fbee9eaa6a5)
 
+# System Configurations
+
+## AD01
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/09a72b53-7bd9-441e-bfa8-e28d83cc4e2a)
+
 ### Setup AD/DS
 
 Install-WindowsFeature DNS -IncludeManagementTools
@@ -34,13 +39,8 @@ Admin:
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/d627d87a-fab5-4cd9-afc7-61f0ef480cce)
 
-
-# System Configurations
-
-## AD01
-![image](https://github.com/max-gallagher/SEC-440/assets/70865313/09a72b53-7bd9-441e-bfa8-e28d83cc4e2a)
-
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/e4d5a3df-2a45-4fc7-ad52-a34c840694d6)
+
 
 ## FS01
 
