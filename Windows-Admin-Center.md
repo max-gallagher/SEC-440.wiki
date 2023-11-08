@@ -100,7 +100,7 @@ Ip should be set automatically through dhcp:
 
 ### Add a new Server (ad01-max)
 
-- Click add in the top right corner
+- Click add in the top left corner
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/686fa83e-a12c-4dcb-baea-c620134df222)
 
@@ -114,7 +114,7 @@ Ip should be set automatically through dhcp:
 
 ### Add a new computer (wks1-max)
 
-- Once again click add in the top right corner
+- Once again click add in the top left corner
 
 - Then instead of clicking on servers click on Windows PCs
 
@@ -125,3 +125,25 @@ Ip should be set automatically through dhcp:
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/4046f258-ddb8-410f-8442-ec085f0d986a)
 
 - Add the device and it should appear on your device list
+
+## Add AD and DNS Extensions through WAC
+
+- Connect to AD01
+
+- Click the settings gear in the top right of the page
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/7aadfd1d-8361-4d36-8084-50436f78562f)
+
+- Go to the extensions menu on the side bar 
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/a8685752-1e4d-4878-85f0-230949365f52)
+
+- Search up Active Directory and DNS and install them
+
+- These will both now be found in the tools menu
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/c255af80-ecc0-4c51-99c9-97fa4fc38be8)
+
+# Setup GPO for WAC Remote Management 
+
+Follow the instructions found on this website in order to set up a group policy to allow for you to remote into wks1 from windows admin center: [https://server-essentials.com/support/windows-admin-center-connection-error-winrm-cannot-complete-the-operation#](https://server-essentials.com/support/windows-admin-center-connection-error-winrm-cannot-complete-the-operation#)
