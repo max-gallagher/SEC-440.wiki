@@ -47,7 +47,48 @@ Domain:
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/7f179985-c3df-46cc-91e2-2dd0dbe955fa)
 
+## Setup DHCP
+
+Install-WindowsFeature DHCP -IncludeManagementTools
+netsh dhcp add securitygroups
+Restart-Service dhcpserver
+Add-DHCPServerv4Scope -Name "lan-scope" -StartRange 10.0.5.50 -EndRange 10.0.5.75 -SubnetMask 255.255.255.0 -State Active -LeaseDuration 1.00:00:00
+Set-DHCPServerv4OptionValue -ScopeID 10.0.5.0 -DnsDomain max.local -DnsServer 10.0.5.5 -Router 10.0.5.1
+Add-DhcpServerInDC -DnsName "ad01-max.max.local" -IpAddress 10.0.5.5
+
 ## FS01
 
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/3d24d6c8-5bb7-4250-acdf-ce5c09d1ee82)
+
+### Join the domain and set hostname
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/64ac6ae2-0925-461f-a109-28b030f929af)
 
 ## WKS01
+
+Ip should be set automatically through dhcp:
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/57fe0588-2ed1-4b2c-9b86-f1598cfbb628)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/fdbe6299-7fcf-49d9-8c0f-21cfec9b2485)
+
+### Join the domain and set hostname
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/3ece46c4-89be-4a40-b6b1-57ac729ccd48)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/0149726c-61e6-4abc-a775-a780df893b17)
+
+# Setup Windows Admin Center
+
+- On fs01 open windows server manager
+
+- This pop-up should appear: 
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/49ff40f2-c664-4808-9e94-2a9643641276)
+
+- Click the link in the pop-up 
+
+- Download Windows Admin Center 
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/2d372bcc-ed92-4199-a2b3-c06e5c7fa33b)
+
+- Once it is downloaded go to the url provided by the installer and it should look something like the image below (there would only be fs01-max normally but I took the screenshot after adding the other systems)
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/41942729-0d73-4a05-91b9-0d0b2602c5e8)
