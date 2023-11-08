@@ -41,6 +41,11 @@ Admin:
 
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/e4d5a3df-2a45-4fc7-ad52-a34c840694d6)
 
+Domain:
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/39241f1a-3725-4c28-afa4-a543cba6f647)
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/7f179985-c3df-46cc-91e2-2dd0dbe955fa)
 
 ## FS01
 
