@@ -80,9 +80,12 @@ Ip should be set automatically through dhcp:
 
 # Setup Windows Admin Center
 
+## Initial Setup
+
 - On fs01 open windows server manager
 
 - This pop-up should appear: 
+
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/49ff40f2-c664-4808-9e94-2a9643641276)
 
 - Click the link in the pop-up 
@@ -92,3 +95,33 @@ Ip should be set automatically through dhcp:
 
 - Once it is downloaded go to the url provided by the installer and it should look something like the image below (there would only be fs01-max normally but I took the screenshot after adding the other systems)
 ![image](https://github.com/max-gallagher/SEC-440/assets/70865313/41942729-0d73-4a05-91b9-0d0b2602c5e8)
+
+## Add new servers/computers
+
+### Add a new Server (ad01-max)
+
+- Click add in the top right corner
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/686fa83e-a12c-4dcb-baea-c620134df222)
+
+- Then click Servers to add a new server
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/0aa38003-122a-45d6-9a80-dfe689e5338b)
+
+- Search up the name of the server you want to add and then login and the server should now appear on your device list
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/0e4ab327-eb3a-49b1-9e19-046fb45ad6d8)
+
+### Add a new computer (wks1-max)
+
+- Once again click add in the top right corner
+
+- Then instead of clicking on servers click on Windows PCs
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/e02dc16f-ec12-40a2-8f58-c72401f2b8d9)
+
+- This time instead of instantly searching the computer you want to add click on "search active directory" then search the device you want to add
+
+![image](https://github.com/max-gallagher/SEC-440/assets/70865313/4046f258-ddb8-410f-8442-ec085f0d986a)
+
+- Add the device and it should appear on your device list
