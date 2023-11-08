@@ -1,7 +1,3 @@
-GPO Setup:
-
-
-
 # Deliverables
 
 Deliverable 1:
