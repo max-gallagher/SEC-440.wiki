@@ -19,5 +19,6 @@
 
 ## Notes
 
+[[5.1 Availability and Redundancy Security Reflection]]
 
 ## Other
